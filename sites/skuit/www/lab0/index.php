@@ -14,7 +14,7 @@ $group = "С024";
 
 <div class="container vh-100 d-flex justify-content-center align-items-center">
 <div class="card shadow-lg p-4 text-center" style="max-width: 400px;">
-<h1 class="h4 text-primary mb-3">HELLO WORLD</h1>
+<h1 class="h4 textg-primary mb-3">HELLO WORLD</h1>
 <div class="alert alert-info mb-3">
 <strong>ФИО:</strong> <?= $fullname?><br>
 <strong>Группа:</strong> <?= $group?>
